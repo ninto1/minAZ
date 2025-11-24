@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arbeitszeit-Tracker</title>
+    <style>
+        body { font-family: system-ui, Arial; margin: 20px; }
+        h2 { margin-top: 30px; }
+        .project { margin: 6px 0; }
+        button { margin-left: 6px; }
+        .small { font-size: 0.9em; color: #555; }
+        table { border-collapse: collapse; margin-top: 10px; }
+        td, th { border: 1px solid #ddd; padding: 6px 10px; }
+    </style>
+</head>
+<body>
+    <h1>Arbeitszeit-Tracker</h1>
+
+    <section>
+        <h2>Projekt anlegen</h2>
+        <input id="projectName" placeholder="Projektname">
+        <button id="createProject">Anlegen</button>
+    </section>
+
+    <section>
+        <h2>Projekte</h2>
+        <div id="projects"></div>
+    </section>
+
+    <section>
+        <h2>Aktive Arbeit</h2>
+        <div id="active">Nicht aktiv</div>
+        <button id="startBtn">Start</button>
+        <button id="stopBtn">Stop</button>
+    </section>
+
+    <section>
+        <h2>Einträge</h2>
+        <div id="entries"></div>
+    </section>
+
+    <section>
+        <h2>Zusammenfassung</h2>
+        <div id="summary"></div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
